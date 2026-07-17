@@ -23,6 +23,19 @@ and continuously improving the way I design, build, and ship software.
 
 </div>
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<a href="https://github.com/AbiPasundan">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=AbiPasundan&show_icons=true&theme=tokyonight&hide_border=true" alt="Wildan's GitHub stats" />
+</a>
+<a href="https://github.com/AbiPasundan">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AbiPasundan&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</a>
+
+</div>
+
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -32,5 +45,11 @@ and continuously improving the way I design, build, and ship software.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbiPasundan/AbiPasundan/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/AbiPasundan/AbiPasundan/output/github-contribution-grid-snake.svg" />
 </picture>
+
+</div>
+
+<div align="center">
+
+_Building, learning, and improving — one commit at a time._
 
 </div>

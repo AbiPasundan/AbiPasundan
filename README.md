@@ -36,15 +36,6 @@ and continuously improving the way I design, build, and ship software.
 
 </div>
 
-## 📊 GitHub Metrics
-
-<div align="center">
-
-<img src="./metrics.svg" alt="GitHub Metrics Dashboard" width="100%" />
-
-</div>
-
-
 ## 🐍 Contribution Snake
 
 <div align="center">

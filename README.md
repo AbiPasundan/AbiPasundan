@@ -36,6 +36,12 @@ and continuously improving the way I design, build, and ship software.
 
 </div>
 
+<img
+  src="./profile-3d-contrib/profile-green-animate.svg"
+  alt="3D Contribution Calendar"
+  width="100%"
+/>
+
 ## 🐍 Contribution Snake
 
 <div align="center">

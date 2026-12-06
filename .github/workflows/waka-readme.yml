@@ -9,10 +9,15 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: waka-readme
+  cancel-in-progress: false
+
 jobs:
   update-readme:
     name: Update Readme with WakaTime Stats
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Update WakaTime Stats
@@ -20,21 +25,5 @@ jobs:
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          PUSH_TOKEN: ${{ github.token }}
-
-          # Lines of Code
-          SHOW_LINES_OF_CODE: "True"
-          SHOW_LOC_CHART: "True"
-
-          # GitHub Activity
-          SHOW_COMMIT: "True"
-          SHOW_DAYS_OF_WEEK: "True"
-
-          # Development Environment
-          SHOW_LANGUAGE: "True"
-          SHOW_OS: "True"
-          SHOW_EDITORS: "True"
-
-          # Appearance
-          BAR_STYLE: "svg"
-          BAR_RADIUS: "4"
+          SHOW_LINES_OF_CODE: "True"   # badge "From Hello World I've Written..."
+          SHOW_LOC_CHART: "False"      # profil Anmol tidak menampilkan chart ini

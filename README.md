@@ -36,6 +36,9 @@ and continuously improving the way I design, build, and ship software.
 
 </div>
 
+## 📅 3D Contribution Calendar
+
+
 <img
   src="./profile-3d-contrib/profile-green-animate.svg"
   alt="3D Contribution Calendar"
@@ -53,6 +56,9 @@ and continuously improving the way I design, build, and ship software.
 </picture>
 
 </div>
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 <div align="center">
 

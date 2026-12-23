@@ -38,12 +38,15 @@ and continuously improving the way I design, build, and ship software.
 
 ## 📅 3D Contribution Calendar
 
-
-<img
-  src="./profile-3d-contrib/profile-green-animate.svg"
-  alt="3D Contribution Calendar"
-  width="100%"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img
+    src="./profile-3d-contrib/profile-green-animate.svg"
+    alt="3D Contribution Calendar"
+    width="100%"
+  />
+</picture>
 
 ## 🐍 Contribution Snake
 

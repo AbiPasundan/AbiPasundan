@@ -1,9 +1,10 @@
 name: Update WakaTime Readme
 
 on:
-  schedule:
-    # Every day at 07:00 WIB (00:00 UTC)
-    - cron: "0 0 * * *"
+  # Temporarily disabled while WakaTime section is removed from README.md
+  # schedule:
+  #   # Every day at 07:00 WIB (00:00 UTC)
+  #   - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
